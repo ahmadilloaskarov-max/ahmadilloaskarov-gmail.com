@@ -1,0 +1,6 @@
+{
+  "name": "NOVA ROBLOX STUDIO",
+  "description": "Browser-based 3D cinematic storytelling video production studio with Roblox-inspired characters, distinct cities, Uzbek story & subtitle tools, timeline editing, and real MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
